@@ -16,7 +16,7 @@ export default {
       "Warm children's picture-book illustration, soft gouache textures, a classroom corner in December. A worn white bedsheet stretched between two desks on four bamboo poles; behind it a flashlight casts a round moon and a row of windows on the cloth; a chubby boy holds up a round cardboard moon with aching arms; a quiet boy crouches adjusting the light, a girl cuts paper silhouettes, a girl in a yellow pinafore reads narration from a notebook; late sun slanting in. Earnest, clumsy, warm-hearted mood. No text, no letters. 4:3."
   },
   body: [
-    '十二月二十五日，星期五。',
+    '十二月二十五日，星期二。',
     '元旦联欢会的节目，班里报了八个。',
     '我们小队报的节目，是影子戏。',
     '这个主意是依菡出的。她说：“我不想站在台上说话。我想在布后面。”',

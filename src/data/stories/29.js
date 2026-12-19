@@ -16,7 +16,7 @@ export default {
       "Warm children's picture-book illustration, soft gouache textures, a living room play mat on a January evening. A seven-month-old baby sits straight up, little legs splayed like a trumpet, hands braced at the sides, head held high, eyes bright; family members crouch around with open hands held back: a grandmother kneeling, a father checking his watch, a mother covering her mouth, a girl in a yellow pinafore lying at the mat edge; warm lamplight, a plastic bowl and cloth books scattered. Breath-held delight. No text, no letters. 4:3."
   },
   body: [
-    '一月三日，星期三。',
+    '一月三日，星期四。',
     '元旦刚过，弟弟迷上了一件事：坐。',
     '七个月零两天，他躺不住了，也趴不住了。趴着的时候，他两只手撑着地，屁股往后一挪一挪，把自己撑成一个“三脚架”——两手一脚，摇摇晃晃。',
     '撑不过三秒，“咕咚”，倒了。',
@@ -25,7 +25,7 @@ export default {
     '奶奶说：“这是要坐。”',
     '“他自己在练。”我说，“没人教他。”',
     '“娃儿都这样。”奶奶说，“先翻，再坐，再爬。一样一样来，急不得。”',
-    '周末，我们给他“考试”。',
+    '元旦那天，我们给他“考试”。',
     '妈妈把他放在地垫中间，四周清干净。',
     '他坐着——确切地说，是被人扶着坐下。妈妈的手一松，他就晃。',
     '左晃，右晃。',

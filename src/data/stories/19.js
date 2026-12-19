@@ -1,7 +1,7 @@
 export default {
   id: 19,
   title: '忘词的那一次',
-  date: '2029-11-17',
+  date: '2029-11-20',
   chapter: 3,
   category: 'school',
   keywords: ['改选', '演讲', '忘词', '投票', '副班长'],
@@ -16,7 +16,7 @@ export default {
       "Warm children's picture-book illustration, soft gouache textures, a class meeting in a November classroom. A girl in a yellow pinafore stands at the front holding a folded speech draft, cheeks pink; tally marks of votes on the blackboard; classmates below, some raising hands, a chubby boy raising his highest, a bespectacled boy sitting very straight; camphor leaves flashing in the window light. Earnest, lively, slightly tense mood. No legible text, no letters. 4:3."
   },
   body: [
-    '十一月十七日，星期二。',
+    '十一月二十日，星期二。',
     '班干部改选。',
     '陈老师在黑板上写了一行字：',
     '“今天，投出你信任的一票。”',
